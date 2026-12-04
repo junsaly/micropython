@@ -84,7 +84,7 @@ class PLAD7175(object):
         if spi_bus is not None:
             self.spi = spi_bus
         else:
-            self.spi = SPI(0, baudrate=freq, polarity=0, phase=0,
+            self.spi = SPI(0, baudrate=freq, polarity=1, phase=1,
                            sck=Pin(sck), mosi=Pin(mosi), miso=Pin(miso))
         self.cs = Pin(cs, Pin.OUT) if cs is not None else None
         self.cs_high()
